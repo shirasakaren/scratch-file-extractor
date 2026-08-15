@@ -6,7 +6,10 @@ Requires Python 3. No extra packages needed.
 
 ## Usage
 
+Download the script and run it:
+
 ```bash
+curl -O https://raw.githubusercontent.com/shirasakaren/scratch-file-extractor/main/scratch_extractor.py
 python3 scratch_extractor.py PATH_TO_FILE
 ```
 
